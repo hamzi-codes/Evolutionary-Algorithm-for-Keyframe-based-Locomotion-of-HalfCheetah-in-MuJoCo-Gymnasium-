@@ -1,0 +1,430 @@
+=================================================================
+  EA Experiment
+  Parent   selection : binary_tournament
+  Survivor selection : binary_tournament
+  Population size    : 20
+  Generations        : 40
+  Keyframes          : 5
+=================================================================
+
+ 1 Initialising population …
+
+ 2 Evaluating initial population …
+
+  Initial best reward : -116.79
+
+─────────────────────────────────────────────────────────────────
+  Generation 1/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 1 best reward : -116.79 | All-time best : -116.79
+
+─────────────────────────────────────────────────────────────────
+  Generation 2/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 2 best reward : -112.25 | All-time best : -112.25
+
+─────────────────────────────────────────────────────────────────
+  Generation 3/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 3 best reward : -99.92 | All-time best : -99.92
+
+─────────────────────────────────────────────────────────────────
+  Generation 4/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 4 best reward : -75.52 | All-time best : -75.52
+
+─────────────────────────────────────────────────────────────────
+  Generation 5/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 5 best reward : -75.52 | All-time best : -75.52
+
+─────────────────────────────────────────────────────────────────
+  Generation 6/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 6 best reward : -68.63 | All-time best : -68.63
+
+─────────────────────────────────────────────────────────────────
+  Generation 7/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 7 best reward : -68.63 | All-time best : -68.63
+
+─────────────────────────────────────────────────────────────────
+  Generation 8/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 8 best reward : -72.32 | All-time best : -68.63
+
+─────────────────────────────────────────────────────────────────
+  Generation 9/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 9 best reward : -70.34 | All-time best : -68.63
+
+─────────────────────────────────────────────────────────────────
+  Generation 10/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 10 best reward : -64.92 | All-time best : -64.92
+
+─────────────────────────────────────────────────────────────────
+  Generation 11/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 11 best reward : -63.46 | All-time best : -63.46
+
+─────────────────────────────────────────────────────────────────
+  Generation 12/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 12 best reward : -58.14 | All-time best : -58.14
+
+─────────────────────────────────────────────────────────────────
+  Generation 13/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 13 best reward : -58.14 | All-time best : -58.14
+
+─────────────────────────────────────────────────────────────────
+  Generation 14/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 14 best reward : -55.05 | All-time best : -55.05
+
+─────────────────────────────────────────────────────────────────
+  Generation 15/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 15 best reward : -45.63 | All-time best : -45.63
+
+─────────────────────────────────────────────────────────────────
+  Generation 16/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 16 best reward : -45.63 | All-time best : -45.63
+
+─────────────────────────────────────────────────────────────────
+  Generation 17/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 17 best reward : -42.64 | All-time best : -42.64
+
+─────────────────────────────────────────────────────────────────
+  Generation 18/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 18 best reward : -42.64 | All-time best : -42.64
+
+─────────────────────────────────────────────────────────────────
+  Generation 19/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 19 best reward : -30.71 | All-time best : -30.71
+
+─────────────────────────────────────────────────────────────────
+  Generation 20/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 20 best reward : -27.35 | All-time best : -27.35
+
+─────────────────────────────────────────────────────────────────
+  Generation 21/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 21 best reward : -24.50 | All-time best : -24.50
+
+─────────────────────────────────────────────────────────────────
+  Generation 22/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 22 best reward : -10.60 | All-time best : -10.60
+
+─────────────────────────────────────────────────────────────────
+  Generation 23/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 23 best reward : -10.03 | All-time best : -10.03
+
+─────────────────────────────────────────────────────────────────
+  Generation 24/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 24 best reward : -3.63 | All-time best : -3.63
+
+─────────────────────────────────────────────────────────────────
+  Generation 25/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 25 best reward : -4.19 | All-time best : -3.63
+
+─────────────────────────────────────────────────────────────────
+  Generation 26/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 26 best reward : 0.29 | All-time best : 0.29
+
+─────────────────────────────────────────────────────────────────
+  Generation 27/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 27 best reward : 7.43 | All-time best : 7.43
+
+─────────────────────────────────────────────────────────────────
+  Generation 28/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 28 best reward : 10.60 | All-time best : 10.60
+
+─────────────────────────────────────────────────────────────────
+  Generation 29/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 29 best reward : 16.13 | All-time best : 16.13
+
+─────────────────────────────────────────────────────────────────
+  Generation 30/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 30 best reward : 13.27 | All-time best : 16.13
+
+─────────────────────────────────────────────────────────────────
+  Generation 31/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 31 best reward : 20.00 | All-time best : 20.00
+
+─────────────────────────────────────────────────────────────────
+  Generation 32/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 32 best reward : 30.66 | All-time best : 30.66
+
+─────────────────────────────────────────────────────────────────
+  Generation 33/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 33 best reward : 30.66 | All-time best : 30.66
+
+─────────────────────────────────────────────────────────────────
+  Generation 34/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 34 best reward : 37.11 | All-time best : 37.11
+
+─────────────────────────────────────────────────────────────────
+  Generation 35/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 35 best reward : 37.11 | All-time best : 37.11
+
+─────────────────────────────────────────────────────────────────
+  Generation 36/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 36 best reward : 37.11 | All-time best : 37.11
+
+─────────────────────────────────────────────────────────────────
+  Generation 37/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 37 best reward : 41.35 | All-time best : 41.35
+
+─────────────────────────────────────────────────────────────────
+  Generation 38/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 38 best reward : 41.35 | All-time best : 41.35
+
+─────────────────────────────────────────────────────────────────
+  Generation 39/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 39 best reward : 41.35 | All-time best : 41.35
+
+─────────────────────────────────────────────────────────────────
+  Generation 40/40
+─────────────────────────────────────────────────────────────────
+
+  Evaluating 20 offspring …
+
+  Re-evaluating survivors …
+
+  Generation 40 best reward : 46.46 | All-time best : 46.46
+
+=================================================================
+  Experiment complete.
+  Best reward found : 46.46
+=================================================================
+
+  Best keyframe sequence:
+  KF    Torques (6 values)                                      Duration
+  ----------------------------------------------------------------------
+  0     +0.1913, -0.2012, +0.0511, +0.3259, -0.0739, -0.1067    23
+  1     +0.4050, +0.0581, -0.2815, -0.1699, -0.2624, +0.0892    44
+  2     +0.8815, -0.4804, +0.0546, -0.3374, -0.3619, -0.4633    10
+  3     -0.6289, -0.6377, -0.0772, +0.2679, +0.3426, +0.1440    21
+  4     -0.1171, -0.4661, -0.2600, -0.2686, -0.3768, -0.5980    10
+
+  Final best episode reward : 46.46
